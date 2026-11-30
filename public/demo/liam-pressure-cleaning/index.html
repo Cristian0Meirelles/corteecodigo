@@ -67,6 +67,7 @@
   .hero-photo{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;max-height:620px;box-shadow:0 30px 60px -30px rgba(14,34,51,.5)}
   .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
   .hero-photo figcaption{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(14,34,51,.86);color:#fff;border-radius:14px;padding:12px 16px;font-size:14px}
+  .hero-photo figcaption span{display:block}
   .hero-photo figcaption b{display:block;font-family:"Bricolage Grotesque";font-size:18px}
 
   /* before / after */
@@ -183,7 +184,7 @@
     .t-house h3{font-size:34px}
     .t-drive{grid-column:span 2}
     .t-roof{grid-column:span 2}
-    .t-com{grid-column:span 6;grid-row:auto;min-height:0;height:auto;padding:22px 24px}
+    .t-com{grid-column:span 6;grid-row:auto;min-height:260px;background-position:center 60%}
     .steps{grid-template-columns:repeat(4,1fr);gap:24px}
     .step{grid-template-columns:1fr;border-top:3px solid var(--ink)}
     .rev-track{overflow:visible;margin:0;padding:0}
@@ -193,6 +194,41 @@
     .ba-grid{grid-template-columns:1fr 1.1fr}
     .t-pool{grid-column:span 3}.t-walk{grid-column:span 3}
   }
+
+  /* phone-first fixes */
+  .compare input{pointer-events:none}
+  .compare{cursor:ew-resize;touch-action:pan-y}
+  footer a[href^="tel"]{display:inline-flex;align-items:center;min-height:44px}
+  .brand small{font-size:12px}
+  footer .proto-note{font-size:13px}
+  @media (max-width:759px){
+    section{padding:52px 0}
+    /* phone hero: big photo of Rudy on top, headline over the fade */
+    .hero{padding:0 0 30px;color:#fff;background:var(--ink)}
+    .hero .wrap.hero-grid{display:flex;flex-direction:column;width:100%;padding:0;gap:0}
+    .hero-photo{order:-1}
+    .hero-photo{border-radius:0;aspect-ratio:auto;max-height:none;height:min(58svh,480px);box-shadow:none}
+    .hero-photo img{object-position:50% 78%}
+    .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,34,51,0) 55%,rgba(14,34,51,.75) 85%,#0E2233 100%)}
+    .hero-photo figcaption{left:12px;right:auto;top:12px;bottom:auto;padding:6px 12px;font-size:12px;border-radius:999px;z-index:1}
+    .hero-photo figcaption b{display:inline;font-size:13px;font-family:"DM Sans"}
+    .hero-photo figcaption span{display:none}
+    .hero-grid>div{position:relative;z-index:1;margin-top:-64px;padding:0 20px}
+    .hero h1{margin:12px 0 10px;font-size:clamp(38px,11vw,52px);color:#fff}
+    .hero h1 em{color:var(--water)}
+    .hero p.lead{color:#d8e6ee;font-size:16.5px}
+    .hero .rating{background:rgba(255,255,255,.95);color:var(--ink)}
+    .hero-ctas{margin-top:20px}
+    .hero-ctas .btn{flex:1 1 auto}
+    .hero .btn-ghost{color:#fff;border-color:rgba(255,255,255,.55)}
+    .hero .perks{color:#fff;margin-top:16px}
+    .ba-copy .credit{display:none}
+    .ba .credit-m{display:block}
+    .sec-head{margin-bottom:24px}
+    .compare{max-height:70vh;margin-inline:auto}
+    .final{padding:52px 0}
+  }
+  .credit-m{display:none;font-size:13px;color:#7f9bad;margin-top:12px}
   @media (prefers-reduced-motion:reduce){
     *{transition:none!important;scroll-behavior:auto!important}
   }
@@ -225,7 +261,7 @@
       <div>
         <span class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 on Google · 90 reviews</span>
         <h1 id="h1">Your home, back to its <em>real color.</em></h1>
-        <p class="lead">Family-owned pressure washing in Orlando since 2016. Rudy cleans houses, roofs, driveways, patios and pavers across Central Florida, and walks you through every step of the job.</p>
+        <p class="lead">Family-owned pressure washing in Orlando since 2016. Houses, roofs, driveways, patios and pavers, done by Rudy himself.</p>
         <div class="hero-ctas">
           <a class="btn btn-sun" href="tel:+14072238412">Call for a free estimate</a>
           <a class="btn btn-ghost" href="sms:+14072238412?&body=Hi%20Rudy%2C%20I%27d%20like%20a%20free%20estimate%20for%20pressure%20washing.">Text Rudy</a>
@@ -239,7 +275,7 @@
 
       <figure class="hero-photo">
         <img src="/demo/liam-pressure-cleaning/img/rudy.jpg" alt="Rudy, owner of LIAM Pressure Cleaning, sitting by a fountain with his surface cleaner" width="720" height="879" fetchpriority="high">
-        <figcaption><b>Meet Rudy</b>Owner and the one who shows up at your door.</figcaption>
+        <figcaption><b>Meet Rudy</b><span>Owner and the one who shows up at your door.</span></figcaption>
       </figure>
     </div>
   </section>
@@ -266,6 +302,7 @@
         <input type="range" min="0" max="100" value="50" aria-label="Slide to compare before and after">
         <span class="knob" aria-hidden="true">⇆</span>
       </div>
+      <p class="credit-m">Photos from @liam_pressure_cleaning on Instagram, used only in this preview.</p>
     </div>
   </section>
 
@@ -301,10 +338,11 @@
           <h3>Walkways &amp; gutters</h3>
           <p>Front walks, gutters and the spots you dread climbing up to.</p>
         </button>
-        <article class="tile t-com">
+        <button type="button" class="tile photo t-com" style="background-image:url(/demo/liam-pressure-cleaning/img/commercial-before.jpg)" data-b="/demo/liam-pressure-cleaning/img/commercial-before.jpg" data-a="/demo/liam-pressure-cleaning/img/commercial-after.jpg" data-t="Commercial properties" data-alt="dumpster pad behind a commercial building">
+          <span class="chip">See before &amp; after</span>
           <h3>Commercial properties</h3>
-          <p>Storefronts, sidewalks and building exteriors for businesses in Central Florida.</p>
-        </article>
+          <p>Dumpster pads, storefronts, sidewalks and building exteriors for businesses in Central Florida.</p>
+        </button>
       </div>
     </div>
   </section>
@@ -413,8 +451,18 @@
 <script>
 {
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const wire=cmp=>{ const r=cmp.querySelector('input'); const set=v=>cmp.style.setProperty('--x',v+'%'); r.addEventListener('input',()=>set(r.value)); set(r.value); return {r,set}; };
-  const wiggle=(c)=>{ if(reduce) return; let t0=null; const step=ts=>{ if(!t0) t0=ts; const k=Math.min(1,(ts-t0)/1600); const v=50+Math.sin(k*Math.PI*2)*28*(1-k); c.r.value=v; c.set(v); if(k<1) requestAnimationFrame(step); }; requestAnimationFrame(step); };
+  const wire=cmp=>{ const r=cmp.querySelector('input'); const set=v=>{v=Math.max(0,Math.min(100,v)); r.value=v; cmp.style.setProperty('--x',v+'%');};
+    r.addEventListener('input',()=>set(+r.value)); set(+r.value);
+    let down=false, sx=0, sy=0, locked=null;
+    const at=e=>{ const b=cmp.getBoundingClientRect(); return (e.clientX-b.left)/b.width*100; };
+    cmp.addEventListener('pointerdown',e=>{ down=true; locked=null; sx=e.clientX; sy=e.clientY; if(e.pointerType==='mouse'){ locked='x'; set(at(e)); } });
+    cmp.addEventListener('pointermove',e=>{ if(!down) return;
+      if(locked===null){ const dx=Math.abs(e.clientX-sx), dy=Math.abs(e.clientY-sy); if(dx<6&&dy<6) return; locked = dx>dy ? 'x' : 'y'; if(locked==='x') cmp.setPointerCapture(e.pointerId); }
+      if(locked==='x'){ set(at(e)); } });
+    const up=e=>{ if(down && locked===null && e.type==='pointerup') set(at(e)); down=false; };
+    cmp.addEventListener('pointerup',up); cmp.addEventListener('pointercancel',()=>{down=false;});
+    return {r,set}; };
+  const wiggle=(c)=>{ if(reduce) return; let t0=null; const step=ts=>{ if(!t0) t0=ts; const k=Math.min(1,(ts-t0)/1600); const v=50+Math.sin(k*Math.PI*2)*28*(1-k); c.set(v); if(k<1) requestAnimationFrame(step); }; requestAnimationFrame(step); };
 
   // results section
   const cmp=document.getElementById('compare'); const C=wire(cmp);
@@ -426,7 +474,7 @@
     tabs.forEach(x=>x.setAttribute('aria-selected',x===b)); place(b);
     imgB.src=b.dataset.b; imgA.src=b.dataset.a;
     imgB.alt='Before: '+b.dataset.alt+', dirty'; imgA.alt='After: '+b.dataset.alt+', clean';
-    C.r.value=50; C.set(50);
+    C.set(50);
   }));
   const ready=()=>place(tabs.find(x=>x.getAttribute('aria-selected')==='true'));
   (document.fonts?document.fonts.ready:Promise.resolve()).then(ready); addEventListener('resize',ready);
@@ -436,7 +484,7 @@
   const mB=mc.querySelector('.mB'), mA=mc.querySelector('.mA'), mT=document.getElementById('mTitle');
   document.querySelectorAll('button.tile[data-b]').forEach(t=>t.addEventListener('click',()=>{
     mB.src=t.dataset.b; mA.src=t.dataset.a; mB.alt='Before: '+t.dataset.alt; mA.alt='After: '+t.dataset.alt+', cleaned by Rudy';
-    mT.innerHTML=t.dataset.t; M.r.value=50; M.set(50);
+    mT.innerHTML=t.dataset.t; M.set(50);
     if(dlg.showModal){ dlg.showModal(); } else { dlg.setAttribute('open',''); }
     wiggle(M);
   }));

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>LIAM Pressure Cleaning · Pressure Washing in Orlando, FL</title>
+<meta name="description" content="Family-owned pressure washing in Orlando, FL since 2016. House exteriors, driveways, roofs and patios. Free estimates and 10% senior discount.">
+<meta property="og:title" content="LIAM Pressure Cleaning · Orlando, FL">
+<meta property="og:description" content="Concept preview by Corte & Código. Family-owned pressure washing since 2016.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E2233'/%3E%3Cpath d='M32 12c8 11 14 19 14 27a14 14 0 0 1-28 0c0-8 6-16 14-27z' fill='%2333B5DB'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0E2233;      /* deep navy */
+    --water:#33B5DB;    /* clean water */
+    --water-deep:#1C7FA6;
+    --concrete:#D4D8DB; /* wet concrete */
+    --white:#F6F8F9;
+    --sun:#FFC63D;      /* Florida sun, CTA */
+    --muted:#5B6B78;
+    --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.05;letter-spacing:-.02em}
+  a{color:inherit}
+  img,svg,canvas{display:block}
+  .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+
+  /* prototype banner */
+  .proto{background:var(--ink);color:#cfe3ee;font-size:13px;text-align:center;padding:8px 16px}
+  .proto b{color:var(--sun);font-weight:700}
+
+  /* header */
+  header{position:sticky;top:0;z-index:20;background:rgba(246,248,249,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(14,34,51,.08)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Bricolage Grotesque";font-weight:800;font-size:19px}
+  .brand svg{width:30px;height:30px}
+  .brand small{display:block;font-family:"DM Sans";font-weight:500;font-size:11px;color:var(--muted);letter-spacing:.02em;margin-top:-2px}
+  .nav-links{display:none;gap:28px;font-weight:500;font-size:15px}
+  .nav-links a{text-decoration:none;opacity:.8}
+  .nav-links a:hover{opacity:1}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease, box-shadow .15s ease}
+  .btn:active{transform:scale(.97)}
+  .btn-sun{background:var(--sun);color:var(--ink);box-shadow:0 6px 18px rgba(255,198,61,.35)}
+  .btn-sun:hover{box-shadow:0 8px 24px rgba(255,198,61,.5)}
+  .btn-ghost{background:transparent;color:var(--ink);border:2px solid rgba(14,34,51,.2)}
+  .btn-sm{min-height:44px;padding:0 16px;font-size:15px}
+
+  /* hero */
+  .hero{padding:36px 0 56px;position:relative}
+  .hero-grid{display:grid;gap:28px}
+  .rating{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid rgba(14,34,51,.1);border-radius:999px;padding:6px 14px 6px 10px;font-size:14px;font-weight:500}
+  .stars{color:#F5A623;letter-spacing:1px}
+  .hero h1{font-size:clamp(42px,11vw,84px);font-weight:800;margin:18px 0 16px}
+  .hero h1 em{font-style:normal;color:var(--water-deep);position:relative;white-space:nowrap}
+  .hero p.lead{font-size:18px;color:var(--muted);max-width:30em}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .perks{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:14px;font-weight:500}
+  .perks span{display:flex;align-items:center;gap:6px}
+  .perks span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--water)}
+
+  .hero-photo{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;max-height:620px;box-shadow:0 30px 60px -30px rgba(14,34,51,.5)}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+  .hero-photo figcaption{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(14,34,51,.86);color:#fff;border-radius:14px;padding:12px 16px;font-size:14px}
+  .hero-photo figcaption b{display:block;font-family:"Bricolage Grotesque";font-size:18px}
+
+  /* before / after */
+  .ba{background:var(--ink);color:#fff}
+  .ba .sec-head p{color:#a9c1cf}
+  .tabs{display:inline-flex;background:#16314a;border-radius:999px;padding:4px;position:relative;margin-bottom:20px}
+  .tabs button{position:relative;z-index:1;border:0;background:none;color:#cfe3ee;font:600 15px "DM Sans";min-height:44px;padding:0 20px;border-radius:999px;cursor:pointer}
+  .tabs button[aria-selected=true]{color:var(--ink)}
+  .tabs .pill{position:absolute;top:4px;bottom:4px;left:4px;border-radius:999px;background:var(--sun);transition:transform .3s ease,width .3s ease}
+  .compare{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;max-width:560px;touch-action:pan-y;user-select:none;background:#16314a}
+  .compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+  .compare .after{clip-path:inset(0 0 0 var(--x,50%))}
+  .compare .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+  .compare .knob{position:absolute;top:50%;left:var(--x,50%);width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:var(--sun);color:var(--ink);display:grid;place-items:center;font-weight:800;box-shadow:0 6px 18px rgba(0,0,0,.35);pointer-events:none}
+  .compare .lbl{position:absolute;top:14px;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;background:rgba(14,34,51,.8);color:#fff;pointer-events:none}
+  .compare .lb{left:14px}.compare .la{right:14px;background:var(--sun);color:var(--ink)}
+  .compare input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+  .compare input:focus-visible ~ .knob{outline:3px solid #fff;outline-offset:3px}
+  .ba-grid{display:grid;gap:28px;align-items:center}
+  .ba-copy p{color:#cfe3ee;font-size:17px;max-width:28em}
+  .credit{font-size:13px;color:#7f9bad;margin-top:14px}
+
+  /* sections */
+  section{padding:72px 0}
+  .sec-head{max-width:36em;margin-bottom:34px}
+  .sec-head h2{font-size:clamp(32px,7vw,52px);font-weight:800}
+  .sec-head p{color:var(--muted);font-size:17px;margin-top:12px}
+
+  /* services bento */
+  .services{background:#fff}
+  .bento{display:grid;gap:14px;grid-template-columns:1fr}
+  .tile{min-height:220px}
+  .tile{border-radius:var(--radius);padding:24px;position:relative;overflow:hidden;min-height:170px;display:flex;flex-direction:column;justify-content:flex-end}
+  .tile h3{font-size:24px;font-weight:700;margin-bottom:6px}
+  .tile p{font-size:15px;opacity:.85}
+  .tile .ill{position:absolute;right:-10px;top:-10px;width:120px;height:120px;opacity:.9}
+  .tile.photo{color:#fff;background:#222 center/cover no-repeat}
+  .tile.photo::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,34,51,0) 30%,rgba(14,34,51,.88) 100%)}
+  .tile.photo>*{position:relative}
+  .t-house{background:var(--ink);color:#fff}
+  .t-drive{background:var(--concrete)}
+  .t-roof{background:#E3F4FA}
+  .t-patio{background:#FFF4D6}
+  .t-com{background:var(--water-deep);color:#fff}
+
+  /* how */
+  .how{background:var(--white)}
+  .steps{display:grid;gap:16px;counter-reset:s}
+  .step{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start;padding:20px 0;border-top:1px solid rgba(14,34,51,.12)}
+  .step::before{counter-increment:s;content:counter(s);width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--water);color:var(--ink);font-family:"Bricolage Grotesque";font-weight:800;font-size:22px}
+  .step h3{font-size:21px;font-weight:700}
+  .step p{color:var(--muted);margin-top:4px}
+
+  /* reviews */
+  .reviews{background:var(--ink);color:#fff}
+  .reviews .sec-head p{color:#a9c1cf}
+  .rev-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;margin-inline:-20px;padding-inline:20px;scrollbar-width:none}
+  .rev-track::-webkit-scrollbar{display:none}
+  .rev{flex:0 0 86%;scroll-snap-align:start;background:#16314a;border-radius:var(--radius);padding:24px}
+  .rev:nth-child(2){background:#123a55}
+  .rev blockquote{font-family:"Bricolage Grotesque";font-size:21px;font-weight:500;line-height:1.3}
+  .rev cite{display:block;margin-top:16px;font-style:normal;font-size:14px;color:#a9c1cf}
+  .dots{display:flex;gap:6px;justify-content:center;margin-top:6px}
+  .dots i{width:8px;height:8px;border-radius:50%;background:#2b4d66;transition:background .2s,width .2s}
+  .dots i.on{background:var(--water);width:22px;border-radius:6px}
+  .src{font-size:13px;color:#7f9bad;margin-top:18px}
+
+  /* info + faq */
+  .info-grid{display:grid;gap:24px}
+  .card{background:#fff;border-radius:var(--radius);padding:26px;border:1px solid rgba(14,34,51,.08)}
+  .card h3{font-size:22px;margin-bottom:12px}
+  .hours{list-style:none;font-size:16px}
+  .hours li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed rgba(14,34,51,.15)}
+  .note{font-size:13px;color:var(--muted);margin-top:10px}
+  details{border-bottom:1px solid rgba(14,34,51,.12)}
+  summary{list-style:none;cursor:pointer;padding:18px 0;font-weight:700;font-size:17px;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-family:"Bricolage Grotesque";font-size:26px;color:var(--water-deep);transition:transform .25s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{padding:0 0 18px;color:var(--muted)}
+
+  /* final cta */
+  .final{background:var(--water);padding:64px 0}
+  .final h2{font-size:clamp(34px,8vw,60px);font-weight:800;max-width:14em}
+  .final p{font-size:18px;margin:14px 0 26px;max-width:32em}
+  .final .btn-ghost{border-color:rgba(14,34,51,.35)}
+
+  footer{background:var(--ink);color:#a9c1cf;padding:36px 0 110px;font-size:14px}
+  footer strong{color:#fff}
+  footer .proto-note{margin-top:16px;padding-top:16px;border-top:1px solid #1f3b52;font-size:12.5px}
+
+  /* sticky call */
+  .sticky{position:fixed;left:50%;bottom:16px;transform:translate(-50%,140%);z-index:30;transition:transform .35s cubic-bezier(.2,.8,.2,1);display:flex;gap:8px;background:var(--ink);padding:8px;border-radius:999px;box-shadow:0 12px 30px rgba(14,34,51,.35)}
+  .sticky.show{transform:translate(-50%,0)}
+  .sticky .btn{min-height:46px;white-space:nowrap;padding:0 18px}
+  .sticky .txt{background:transparent;color:#fff;border:2px solid #2b4d66}
+
+  @media (min-width:760px){
+    .nav-links{display:flex}
+    .hero{padding:60px 0 80px}
+    .hero-grid{grid-template-columns:1.05fr 1fr;align-items:center;gap:48px}
+    .bento{grid-template-columns:repeat(6,1fr);grid-auto-rows:190px}
+    .t-house{grid-column:span 4;grid-row:span 2}
+    .t-house h3{font-size:34px}
+    .t-drive{grid-column:span 2}
+    .t-roof{grid-column:span 2}
+    .t-com{grid-column:span 6;min-height:0;grid-row:auto}
+    .steps{grid-template-columns:repeat(4,1fr);gap:24px}
+    .step{grid-template-columns:1fr;border-top:3px solid var(--ink)}
+    .rev-track{overflow:visible;margin:0;padding:0}
+    .rev{flex:1}
+    .dots{display:none}
+    .info-grid{grid-template-columns:1fr 1.3fr}
+    .ba-grid{grid-template-columns:1fr 1.1fr}
+    .t-pool{grid-column:span 3}.t-walk{grid-column:span 3}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+</head>
+<body>
+
+<div class="proto">Concept preview by Corte &amp; Código. <b>Not the official website</b> of LIAM Pressure Cleaning LLC.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="LIAM Pressure Cleaning, home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0E2233"/><path d="M32 12c8 11 14 19 14 27a14 14 0 0 1-28 0c0-8 6-16 14-27z" fill="#33B5DB"/><path d="M26 40a7 7 0 0 0 6 6" stroke="#F6F8F9" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+      <span>LIAM<small>Pressure Cleaning · Orlando</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#results">Results</a>
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-sun btn-sm" href="tel:+14072238412">Call now</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 on Google · 90 reviews</span>
+        <h1 id="h1">Your home, back to its <em>real color.</em></h1>
+        <p class="lead">Family-owned pressure washing in Orlando since 2016. Rudy cleans houses, roofs, driveways, patios and pavers across Central Florida, and walks you through every step of the job.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-sun" href="tel:+14072238412">Call for a free estimate</a>
+          <a class="btn btn-ghost" href="sms:+14072238412?&body=Hi%20Rudy%2C%20I%27d%20like%20a%20free%20estimate%20for%20pressure%20washing.">Text Rudy</a>
+        </div>
+        <div class="perks">
+          <span>Free estimates</span>
+          <span>10% senior discount</span>
+          <span>Homes and businesses</span>
+        </div>
+      </div>
+
+      <figure class="hero-photo">
+        <img src="img/rudy.jpg" alt="Rudy, owner of LIAM Pressure Cleaning, sitting by a fountain with his surface cleaner" width="720" height="879" fetchpriority="high">
+        <figcaption><b>Meet Rudy</b>Owner and the one who shows up at your door.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="ba" id="results" aria-labelledby="ba">
+    <div class="wrap ba-grid">
+      <div class="ba-copy">
+        <div class="sec-head">
+          <h2 id="ba">Same patio. Same angle. One visit.</h2>
+          <p>Real jobs from Rudy's Instagram. Drag the handle to compare.</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Choose a job">
+          <span class="pill" id="pill" aria-hidden="true"></span>
+          <button role="tab" aria-selected="true" data-b="img/patio-before.jpg" data-a="img/patio-after.jpg" data-alt="patio pavers next to the pool">Paver patio</button>
+          <button role="tab" aria-selected="false" data-b="img/pool-before.jpg" data-a="img/pool-after.jpg" data-alt="pool deck pavers by the waterfall">Pool deck</button>
+        </div>
+        <p class="credit">Photos from @liam_pressure_cleaning on Instagram, used only in this preview.</p>
+      </div>
+      <div class="compare" id="compare">
+        <img id="imgB" src="img/patio-before.jpg" alt="Before: patio pavers next to the pool, with weeds and dirt" width="700" height="874">
+        <img id="imgA" class="after" src="img/patio-after.jpg" alt="After: patio pavers next to the pool, clean" width="700" height="874">
+        <span class="lbl lb">Before</span><span class="lbl la">After</span>
+        <span class="bar" aria-hidden="true"></span>
+        <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Slide to compare before and after">
+        <span class="knob" aria-hidden="true">⇆</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="sv">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="sv">What Rudy cleans</h2>
+        <p>Florida heat, rain and humidity leave mildew, algae and dirt on every surface. These are the jobs his customers book most. All photos are his own work.</p>
+      </div>
+      <div class="bento">
+        <article class="tile photo t-house" style="background-image:url(img/roof.jpg)">
+          <h3>Roofs &amp; house washing</h3>
+          <p>Black streaks on tile roofs, mildew on walls, porch ceilings and windows.</p>
+        </article>
+        <article class="tile photo t-drive" style="background-image:url(img/driveway.jpg)">
+          <h3>Driveways &amp; sidewalks</h3>
+          <p>Dark stains and green edges on concrete.</p>
+        </article>
+        <article class="tile photo t-roof" style="background-image:url(img/patio-after.jpg)">
+          <h3>Patios &amp; pavers</h3>
+          <p>Weeds out of the joints and color back in the stone.</p>
+        </article>
+        <article class="tile photo t-pool" style="background-image:url(img/pool-deck.jpg)">
+          <h3>Pool decks</h3>
+          <p>Algae and dark patches around the pool.</p>
+        </article>
+        <article class="tile photo t-walk" style="background-image:url(img/walkway.jpg)">
+          <h3>Walkways &amp; gutters</h3>
+          <p>Front walks, gutters and the spots you dread climbing up to.</p>
+        </article>
+        <article class="tile t-com">
+          <h3>Commercial properties</h3>
+          <p>Storefronts, sidewalks and building exteriors for businesses in Central Florida.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="how" aria-labelledby="hw">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="hw">From first call to clean</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><div><h3>Call or text</h3><p>Tell Rudy what needs cleaning. Photos help.</p></div></div>
+        <div class="step"><div><h3>Free estimate</h3><p>A clear price before any work starts. Seniors get 10% off.</p></div></div>
+        <div class="step"><div><h3>On-time cleaning</h3><p>He shows up when he says and explains each phase of the job.</p></div></div>
+        <div class="step"><div><h3>See the difference</h3><p>Walk around the house with him at the end and check every surface.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="rv">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="rv">90 reviews. All five stars.</h2>
+        <p>A few words from Orlando homeowners on Google.</p>
+      </div>
+      <div class="rev-track" id="revTrack">
+        <figure class="rev">
+          <blockquote>“Arrived on time, and informed us of what he was doing at each phase of the job.”</blockquote>
+          <cite>GriffithPhotogr · Google review</cite>
+        </figure>
+        <figure class="rev">
+          <blockquote>“We can't believe how much of a transformation we are seeing.”</blockquote>
+          <cite>D D · Google review</cite>
+        </figure>
+        <figure class="rev">
+          <blockquote>“My house looks noticeably brighter and cleaner!”</blockquote>
+          <cite>Angelina Castro · Google review</cite>
+        </figure>
+      </div>
+      <div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+      <p class="src">Excerpts from public Google reviews, shown in this preview so the owner can see how they could be featured.</p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="fq">
+    <div class="wrap info-grid">
+      <div class="card">
+        <h3>Hours</h3>
+        <ul class="hours">
+          <li><span>Monday to Saturday</span><b>8 AM to 5 PM</b></li>
+          <li><span>Sunday</span><b>Closed</b></li>
+        </ul>
+        <p class="note">Serving Central Florida, based near Orlando and Windermere. Hours to confirm with the owner.</p>
+        <div style="margin-top:22px">
+          <a class="btn btn-sun" href="tel:+14072238412" style="width:100%">Call (407) 223-8412</a>
+        </div>
+      </div>
+      <div>
+        <div class="sec-head" style="margin-bottom:8px"><h2 id="fq">Questions</h2></div>
+        <details><summary>Is the estimate really free?</summary><p>Yes. Call or text with what you need cleaned and you get a price before any work begins.</p></details>
+        <details><summary>Do you offer a senior discount?</summary><p>Yes, seniors get 10% off.</p></details>
+        <details><summary>Do you work on businesses too?</summary><p>Yes, residential and commercial properties in the Orlando area.</p></details>
+        <details><summary>Can you clean my roof?</summary><p>Roof cleaning is one of the most requested jobs. Ask Rudy about the right method for your roof type when you call.</p></details>
+        <details><summary>How long has LIAM been around?</summary><p>LIAM Pressure Cleaning is a family-owned business, working in Orlando since 2016.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" aria-labelledby="fn">
+    <div class="wrap">
+      <h2 id="fn">Ready to see your driveway white again?</h2>
+      <p>Free estimate, honest price, and a local family business that has been doing this since 2016.</p>
+      <div class="hero-ctas">
+        <a class="btn" style="background:var(--ink);color:#fff" href="tel:+14072238412">Call for a free estimate</a>
+        <a class="btn btn-ghost" href="sms:+14072238412?&body=Hi%20Rudy%2C%20I%27d%20like%20a%20free%20estimate%20for%20pressure%20washing.">Text Rudy</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>LIAM Pressure Cleaning LLC</strong><br>
+    Family-owned pressure washing · Orlando, FL<br>
+    <a href="tel:+14072238412">(407) 223-8412</a>
+    <p class="proto-note">This page is a concept preview made by Corte &amp; Código (corteecodigo.br@gmail.com) to show what a website for LIAM Pressure Cleaning could look like. It is not the official website and is not indexed by search engines. Business details come from the public Google Business profile, Angi listing and Instagram @liam_pressure_cleaning; photos are from that Instagram account and are used only in this preview.</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky">
+  <a class="btn btn-sun" href="tel:+14072238412">Call · Free estimate</a>
+  <a class="btn txt" href="sms:+14072238412" aria-label="Text Rudy">Text</a>
+</div>
+
+<script>
+{
+  const cmp=document.getElementById('compare'), rng=document.getElementById('baRange');
+  const setX=v=>cmp.style.setProperty('--x',v+'%');
+  rng.addEventListener('input',()=>setX(rng.value));
+  setX(50);
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // intro: handle glides once so people see it moves
+  if(!reduce){
+    const io=new IntersectionObserver(en=>{ if(!en[0].isIntersecting) return; io.disconnect();
+      let t0=null; const step=ts=>{ if(!t0) t0=ts; const k=Math.min(1,(ts-t0)/1600);
+        const v=50+Math.sin(k*Math.PI*2)*28*(1-k); rng.value=v; setX(v); if(k<1) requestAnimationFrame(step); };
+      requestAnimationFrame(step); },{threshold:.6});
+    io.observe(cmp);
+  }
+  // tabs
+  const tabs=[...document.querySelectorAll('.tabs button')], pill=document.getElementById('pill');
+  const imgB=document.getElementById('imgB'), imgA=document.getElementById('imgA');
+  const place=b=>{ pill.style.width=b.offsetWidth+'px'; pill.style.transform=`translateX(${b.offsetLeft-4}px)`; };
+  tabs.forEach(b=>b.addEventListener('click',()=>{
+    tabs.forEach(x=>x.setAttribute('aria-selected',x===b)); place(b);
+    imgB.src=b.dataset.b; imgA.src=b.dataset.a;
+    imgB.alt='Before: '+b.dataset.alt+', dirty'; imgA.alt='After: '+b.dataset.alt+', clean';
+    rng.value=50; setX(50);
+  }));
+  const ready=()=>place(tabs.find(x=>x.getAttribute('aria-selected')==='true'));
+  document.fonts ? document.fonts.ready.then(ready) : ready();
+  addEventListener('resize',ready);
+
+  // sticky call bar
+  const sticky=document.getElementById('sticky');
+  new IntersectionObserver(en=>{ sticky.classList.toggle('show', !en[0].isIntersecting); },{threshold:0}).observe(document.querySelector('.hero'));
+
+  // review dots
+  const track=document.getElementById('revTrack'), dots=[...document.querySelectorAll('#dots i')];
+  track.addEventListener('scroll',()=>{ const i=Math.round(track.scrollLeft/(track.firstElementChild.offsetWidth+14)); dots.forEach((d,j)=>d.classList.toggle('on',j===i)); },{passive:true});
+}
+</script>
+</body>
+</html>

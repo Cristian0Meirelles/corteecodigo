@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Noble Services of Central Florida · Landscaping &amp; Exterior Cleaning</title>
+<meta name="description" content="Landscaping, lawn care, rock and mulch beds, yard cleanups, exterior cleaning and holiday lights in Central Florida. Free quotes. Call or text (407) 765-7503.">
+<link rel="icon" type="image/png" href="/demo/noble-services/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  /* VOICE: a proud local crew, plain-spoken, like their yard sign
+     IDEA: the red-white-navy yard sign planted in a finished lawn
+     PICTURE: their own photo of a lit-up house with the Noble sign
+     COLOUR/TYPE: sign navy + sign red on white, Archivo wide + DM Sans
+     LAYOUT: phone first, photo on top, stripes as the one recurring mark */
+  :root{--navy:#14245C;--navy2:#0D1A45;--red:#D3263A;--white:#fff;--paper:#F4F5F8;--muted:#5A6378;--grass:#3E8E3E;--r:18px}
+  *{box-sizing:border-box;margin:0;padding:0;min-width:0}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{font:16.5px/1.55 "DM Sans",system-ui,sans-serif;color:var(--navy2);background:var(--white);overflow-x:clip;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:"Archivo",sans-serif;font-stretch:115%;line-height:1.02;letter-spacing:-.01em}
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+  .proto{background:var(--navy2);color:#c9d2ea;font-size:13px;text-align:center;padding:8px 16px}
+  .proto b{color:#fff}
+  .stripes{display:inline-grid;gap:3px;width:22px}
+  .stripes i{display:block;height:4px;background:var(--red);border-radius:1px}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(20,36,92,.1)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .brand img{width:42px;height:42px;border-radius:8px}
+  .brand b{font-family:"Archivo";font-stretch:120%;font-weight:900;font-size:18px;color:var(--navy);display:block;line-height:1}
+  .brand small{font-size:12px;color:var(--muted)}
+  .links{display:none;gap:26px;font-weight:500;font-size:15px}
+  .links a{text-decoration:none;opacity:.8}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:transform .15s}
+  .btn:active{transform:scale(.97)}
+  .btn-red{background:var(--red);color:#fff;box-shadow:0 8px 20px -8px rgba(211,38,58,.7)}
+  .btn-line{border:2px solid currentColor;color:inherit;background:transparent}
+  .btn-sm{min-height:44px;padding:0 16px;font-size:15px}
+
+  /* hero */
+  .hero{background:var(--navy2);color:#fff}
+  .hero-grid{display:flex;flex-direction:column}
+  .hero-photo{position:relative;height:min(56svh,470px);overflow:hidden}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:42% 60%}
+  .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,26,69,0) 50%,rgba(13,26,69,.8) 85%,#0D1A45 100%)}
+  .hero-photo span{position:absolute;left:14px;top:14px;z-index:1;background:rgba(13,26,69,.85);font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
+  .hero-copy{position:relative;z-index:1;margin-top:-70px;padding:0 20px 34px}
+  .rating{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--navy2);border-radius:999px;padding:6px 14px 6px 10px;font-size:14px;font-weight:500}
+  .stars{color:#F5A623;letter-spacing:1px}
+  .hero h1{font-size:clamp(38px,11vw,64px);font-weight:900;margin:14px 0 12px}
+  .hero h1 em{font-style:normal;color:#ff5a6c}
+  .hero p.lead{color:#d6ddf0;max-width:30em}
+  .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .ctas .btn{flex:1 1 auto}
+  .hero .btn-line{color:#fff;border-color:rgba(255,255,255,.5)}
+  .perks{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:16px;font-size:14px;font-weight:500;color:#fff}
+  .perks span::before{content:"✓ ";color:#ff5a6c;font-weight:900}
+
+  section{padding:56px 0}
+  .head{max-width:38em;margin-bottom:26px}
+  .head h2{font-size:clamp(30px,8vw,48px);font-weight:900}
+  .head p{color:var(--muted);margin-top:10px;font-size:17px}
+
+  /* before/after */
+  .ba{background:var(--paper)}
+  .ba-grid{display:grid;gap:26px;align-items:center}
+  .compare{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:9/16;max-height:72vh;max-width:420px;width:100%;margin-inline:auto;touch-action:pan-y;user-select:none;cursor:ew-resize;background:#ddd;box-shadow:0 26px 50px -28px rgba(13,26,69,.6)}
+  .compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+  .compare .after{clip-path:inset(0 0 0 var(--x,50%))}
+  .compare .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+  .compare .knob{position:absolute;top:50%;left:var(--x,50%);width:50px;height:50px;margin:-25px 0 0 -25px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:900;box-shadow:0 6px 18px rgba(0,0,0,.35);pointer-events:none}
+  .compare .lbl{position:absolute;top:14px;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;background:rgba(13,26,69,.85);color:#fff;pointer-events:none}
+  .compare .lb{left:14px}.compare .la{right:14px;background:var(--red)}
+  .compare input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;pointer-events:none}
+  .ba-copy blockquote{font-family:"Archivo";font-stretch:110%;font-size:22px;font-weight:700;line-height:1.25;color:var(--navy);border-left:5px solid var(--red);padding-left:16px;margin-top:20px}
+  .ba-copy small{display:block;color:var(--muted);margin-top:10px;font-size:13px}
+
+  /* services */
+  .svc{display:grid;gap:12px}
+  .tile{position:relative;border-radius:var(--r);overflow:hidden;min-height:230px;display:flex;flex-direction:column;justify-content:flex-end;padding:20px;color:#fff;background:#222 center/cover no-repeat}
+  .tile::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,26,69,0) 35%,rgba(13,26,69,.9) 100%)}
+  .tile>*{position:relative}
+  .tile h3{font-size:24px;font-weight:800}
+  .tile p{font-size:15px;opacity:.9;margin-top:4px}
+
+  /* holiday band */
+  .holiday{background:var(--navy2);color:#fff;padding:0}
+  .holiday-grid{display:grid}
+  .holiday-img{min-height:300px;background:url(/demo/noble-services/img/lights-palms.jpg) center 40%/cover}
+  .holiday-copy{padding:40px 20px}
+  .holiday-copy h2{font-size:clamp(30px,8vw,46px);font-weight:900}
+  .holiday-copy p{color:#d6ddf0;margin:12px 0 22px}
+
+  /* reviews */
+  .reviews{background:#fff}
+  .rev-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:0 20px 12px;scrollbar-width:none}
+  .rev-track::-webkit-scrollbar{display:none}
+  .rev{flex:0 0 86%;scroll-snap-align:start;background:var(--paper);border-radius:var(--r);padding:22px;border-top:5px solid var(--red)}
+  .rev blockquote{font-size:18px;font-weight:500;line-height:1.4}
+  .rev cite{display:block;margin-top:14px;font-style:normal;font-size:14px;color:var(--muted)}
+  .dots{display:flex;gap:6px;justify-content:center;margin-top:6px}
+  .dots i{width:8px;height:8px;border-radius:50%;background:#cfd5e3;transition:.2s}
+  .dots i.on{background:var(--red);width:22px;border-radius:6px}
+  .scores{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .score{background:var(--navy);color:#fff;border-radius:14px;padding:12px 16px;font-size:14px}
+  .score b{font-family:"Archivo";font-size:22px;display:block}
+
+  /* contact */
+  .contact{background:var(--paper)}
+  .c-grid{display:grid;gap:22px}
+  .card{background:#fff;border-radius:var(--r);padding:24px;box-shadow:0 1px 0 rgba(13,26,69,.06)}
+  .card h3{font-size:22px;margin-bottom:12px}
+  .rows{list-style:none}
+  .rows li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed rgba(13,26,69,.15);font-size:15.5px}
+  .rows li{align-items:center}
+  .rows a{display:inline-flex;align-items:center;justify-content:flex-end;min-height:44px;font-weight:700;text-decoration:none;overflow-wrap:anywhere;text-align:right}
+  .map{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;background:#dfe4ee}
+  .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .soc{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 16px;border-radius:12px;border:2px solid rgba(13,26,69,.15);font-weight:700;text-decoration:none;background:#fff}
+  details{border-bottom:1px solid rgba(13,26,69,.12)}
+  summary{list-style:none;cursor:pointer;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font:900 24px "Archivo";color:var(--red);transition:transform .2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{padding-bottom:16px;color:var(--muted)}
+
+  .final{background:var(--red);color:#fff;padding:54px 0}
+  .final h2{font-size:clamp(32px,9vw,56px);font-weight:900;max-width:14em}
+  .final p{margin:12px 0 22px;font-size:17px}
+  .final .btn-w{background:#fff;color:var(--red)}
+  footer{background:var(--navy2);color:#b9c3de;padding:34px 0 110px;font-size:14px}
+  footer b{color:#fff}
+  footer a{display:inline-flex;align-items:center;min-height:44px}
+  .note{margin-top:14px;padding-top:14px;border-top:1px solid #23336a;font-size:13px}
+
+  .sticky{position:fixed;left:50%;bottom:14px;transform:translate(-50%,150%);z-index:30;display:flex;gap:8px;background:var(--navy2);padding:7px;border-radius:16px;box-shadow:0 12px 30px rgba(13,26,69,.4);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .sticky.show{transform:translate(-50%,0)}
+  .sticky .btn{min-height:46px;padding:0 16px}
+  .sticky .btn-line{color:#fff;border-color:#33447c}
+
+  @media (min-width:760px){
+    .links{display:flex}
+    .hero-grid{display:grid;grid-template-columns:1fr 1.1fr;align-items:stretch;min-height:600px}
+    .hero-photo{order:2;height:auto}
+    .hero-photo::after{background:linear-gradient(90deg,#0D1A45 0%,rgba(13,26,69,0) 30%)}
+    .hero-copy{margin:0;padding:70px 40px 70px max(20px,calc((100vw - 1140px)/2));align-self:center}
+    section{padding:80px 0}
+    .ba-grid{grid-template-columns:1fr 1fr}
+    .svc{grid-template-columns:repeat(6,1fr);grid-auto-rows:240px}
+    .svc .tile:nth-child(1){grid-column:span 4;grid-row:span 2}
+    .svc .tile:nth-child(2),.svc .tile:nth-child(3){grid-column:span 2}
+    .svc .tile:nth-child(n+4){grid-column:span 2}
+    .holiday-grid{grid-template-columns:1.2fr 1fr}
+    .holiday-copy{padding:70px 50px}
+    .rev-track{overflow:visible;margin:0;padding:0}
+    .rev{flex:1}
+    .dots{display:none}
+    .c-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="proto">Concept preview by Corte &amp; Código. <b>Not the official website</b> of Noble Services of Central Florida.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="/demo/noble-services/img/logo.png" alt="Noble Services logo" width="42" height="42"><span><b>NOBLE SERVICES</b><small>of Central Florida</small></span></a>
+    <nav class="links" aria-label="Main"><a href="#work">Our work</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-red btn-sm" href="tel:+14077657503">Call</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0" aria-labelledby="h1">
+    <div class="hero-grid">
+      <figure class="hero-photo">
+        <img src="/demo/noble-services/img/lights-sign.jpg" alt="A Central Florida home lit up for the holidays, with the Noble Services yard sign on the lawn" width="875" height="656" fetchpriority="high">
+        <span>A real Noble Services job</span>
+      </figure>
+      <div class="hero-copy">
+        <span class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 on Google · 92 reviews</span>
+        <h1 id="h1">What you need is <em>what we do.</em></h1>
+        <p class="lead">Landscaping, lawn care, rock and mulch beds, yard cleanups and exterior cleaning across Central Florida. Elijah answers fast and quotes free.</p>
+        <div class="ctas">
+          <a class="btn btn-red" href="tel:+14077657503">Call for a free quote</a>
+          <a class="btn btn-line" href="sms:+14077657503">Text Elijah</a>
+        </div>
+        <div class="perks"><span>Free quotes</span><span>Homes &amp; businesses</span><span>Fair prices</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ba" id="work" aria-labelledby="bah">
+    <div class="wrap ba-grid">
+      <div class="ba-copy">
+        <div class="head" style="margin-bottom:0">
+          <h2 id="bah">From tired grass to a backyard worth showing off.</h2>
+          <p>A real Noble job: about 11,000 pounds of rock, new beds and a clean path. Drag across the photo to compare.</p>
+        </div>
+        <blockquote>"Elijah is a person who cares about the job and the work, prices are fair."</blockquote>
+        <small>Trey Long, Google review</small>
+      </div>
+      <div class="compare" id="compare">
+        <img src="/demo/noble-services/img/yard-before.jpg" alt="Before: side yard with patchy grass along the fence" width="261" height="463">
+        <img class="after" src="/demo/noble-services/img/yard-after.jpg" alt="After: the same side yard with a white rock path and planted black-rock beds" width="261" height="463">
+        <span class="lbl lb">Before</span><span class="lbl la">After</span>
+        <span class="bar" aria-hidden="true"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Slide to compare before and after">
+        <span class="knob" aria-hidden="true">⇆</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="svh">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="svh">What Noble does</h2>
+        <p>Every photo here is a real job from their Instagram.</p>
+      </div>
+      <div class="svc">
+        <article class="tile" style="background-image:url(/demo/noble-services/img/front-house.jpg)"><h3>Landscaping &amp; curb appeal</h3><p>Shaped shrubs, fresh mulch, clean edges and a front yard that looks cared for.</p></article>
+        <article class="tile" style="background-image:url(/demo/noble-services/img/rock-porch.jpg)"><h3>Rock &amp; gravel beds</h3><p>Low-maintenance beds that hold up to Florida rain.</p></article>
+        <article class="tile" style="background-image:url(/demo/noble-services/img/mulch-white-house.jpg)"><h3>Mulch &amp; bed refresh</h3><p>Black, red or brown mulch, weeds pulled first.</p></article>
+        <article class="tile" style="background-image:url(/demo/noble-services/img/lawn-stripes.jpg);background-position:30% center"><h3>Lawn care</h3><p>Mowing, edging and trimming on a schedule.</p></article>
+        <article class="tile" style="background-image:url(/demo/noble-services/img/front-yard.jpg)"><h3>Yard cleanups</h3><p>Weeds, overgrown vines and debris hauled away.</p></article>
+        <article class="tile" style="background-image:url(/demo/noble-services/img/sidewalk-clean.jpg)"><h3>Exterior cleaning</h3><p>Sidewalks, driveways and walls washed clean.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="holiday" aria-labelledby="hh">
+    <div class="holiday-grid">
+      <div class="holiday-img" role="img" aria-label="Palm trees wrapped in red and white lights in front of a Florida home"></div>
+      <div class="holiday-copy">
+        <h2 id="hh">Christmas lights, up and taken down for you.</h2>
+        <p>Palm trees, rooflines and oaks wrapped by the Noble crew. Booking now for this season.</p>
+        <a class="btn btn-red" href="sms:+14077657503">Text to book lights</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="rvh">
+    <div class="wrap">
+      <div class="head"><h2 id="rvh">92 reviews. All five stars.</h2><p>What Central Florida homeowners say on Google.</p></div>
+      <div class="rev-track" id="revTrack">
+        <figure class="rev"><blockquote>"Wonderful service, very professional. Elijah was awesome."</blockquote><cite>Chris Dickens · Google</cite></figure>
+        <figure class="rev"><blockquote>"Great company, really great service."</blockquote><cite>Trey Long · Google</cite></figure>
+        <figure class="rev"><blockquote>"Very happy with today's work from Noble Services."</blockquote><cite>Cindy Quandt · Google</cite></figure>
+      </div>
+      <div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+      <div class="scores">
+        <div class="score"><b>5.0 ★</b>Google, 92 reviews</div>
+        <div class="score"><b>100%</b>Recommend on Facebook</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="ch">
+    <div class="wrap c-grid">
+      <div>
+        <div class="head"><h2 id="ch">Get a free quote</h2><p>Call, text or WhatsApp. Elijah usually calls back within minutes.</p></div>
+        <div class="card">
+          <ul class="rows">
+            <li><span>Phone &amp; text</span><a href="tel:+14077657503">(407) 765-7503</a></li>
+            <li><span>WhatsApp</span><a href="https://wa.me/14077657503" target="_blank" rel="noopener">Message us</a></li>
+            <li><span>Email</span><a href="mailto:nobleservicesofcentralflorida@gmail.com">nobleservicesofcentralflorida@gmail.com</a></li>
+            <li><span>Area</span><b>Central Florida</b></li>
+          </ul>
+          <div class="socials">
+            <a class="soc" href="https://www.instagram.com/nobleservicesofcentralflorida/" target="_blank" rel="noopener">Instagram</a>
+            <a class="soc" href="https://www.facebook.com/share/18Lvs19udz/" target="_blank" rel="noopener">Facebook</a>
+            <a class="soc" href="https://www.google.com/maps/place/Noble+Services+of+Central+Florida/@28.4931361,-81.646989,8z" target="_blank" rel="noopener">Google</a>
+          </div>
+        </div>
+        <details><summary>Are quotes really free?</summary><p>Yes. Send a few photos by text and Elijah will give you a price.</p></details>
+        <details><summary>Do you do one-time cleanups?</summary><p>Yes, from a single weekend cleanup to regular lawn service.</p></details>
+        <details><summary>Do you work on businesses?</summary><p>Yes, homes and commercial properties in Central Florida.</p></details>
+      </div>
+      <div class="map">
+        <iframe src="https://www.google.com/maps?q=Noble+Services+of+Central+Florida&amp;ll=28.54,-81.38&amp;z=9&amp;output=embed" title="Map of the Central Florida service area" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" aria-labelledby="fh">
+    <div class="wrap">
+      <h2 id="fh">Your yard, done right this week.</h2>
+      <p>Free quote, fair price, and a local crew that cares about the work.</p>
+      <div class="ctas" style="max-width:520px">
+        <a class="btn btn-w" href="tel:+14077657503">Call (407) 765-7503</a>
+        <a class="btn btn-line" href="sms:+14077657503">Text us</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Noble Services of Central Florida LLC</b><br>
+    Landscaping &amp; exterior cleaning · Central Florida<br>
+    <a href="tel:+14077657503">(407) 765-7503</a>
+    <p class="note">Concept preview made by Corte &amp; Código (corteecodigo.br@gmail.com) to show what a website for Noble Services could look like. Not the official website and not indexed by search engines. Photos and details come from Noble Services' public Instagram, Facebook and Google pages and are used only in this preview.</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky">
+  <a class="btn btn-red" href="tel:+14077657503">Call · Free quote</a>
+  <a class="btn btn-line" href="sms:+14077657503">Text</a>
+</div>
+
+<script>
+{
+  const cmp=document.getElementById('compare'), r=cmp.querySelector('input');
+  const set=v=>{v=Math.max(0,Math.min(100,v)); r.value=v; cmp.style.setProperty('--x',v+'%');};
+  set(50);
+  let down=false,sx=0,sy=0,lock=null;
+  const at=e=>{const b=cmp.getBoundingClientRect(); return (e.clientX-b.left)/b.width*100;};
+  cmp.addEventListener('pointerdown',e=>{down=true;lock=null;sx=e.clientX;sy=e.clientY; if(e.pointerType==='mouse'){lock='x';set(at(e));}});
+  cmp.addEventListener('pointermove',e=>{ if(!down) return;
+    if(lock===null){const dx=Math.abs(e.clientX-sx),dy=Math.abs(e.clientY-sy); if(dx<6&&dy<6) return; lock=dx>dy?'x':'y'; if(lock==='x') cmp.setPointerCapture(e.pointerId);}
+    if(lock==='x') set(at(e)); });
+  cmp.addEventListener('pointerup',e=>{ if(down&&lock===null) set(at(e)); down=false; });
+  cmp.addEventListener('pointercancel',()=>{down=false;});
+  r.addEventListener('input',()=>set(+r.value));
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    const io=new IntersectionObserver(en=>{ if(!en[0].isIntersecting) return; io.disconnect(); let t0=null;
+      const step=ts=>{ if(!t0) t0=ts; const k=Math.min(1,(ts-t0)/1600); set(50+Math.sin(k*Math.PI*2)*28*(1-k)); if(k<1) requestAnimationFrame(step); };
+      requestAnimationFrame(step); },{threshold:.6});
+    io.observe(cmp);
+  }
+  const sticky=document.getElementById('sticky');
+  new IntersectionObserver(en=>sticky.classList.toggle('show',!en[0].isIntersecting)).observe(document.querySelector('.hero'));
+  const track=document.getElementById('revTrack'), dots=[...document.querySelectorAll('#dots i')];
+  track.addEventListener('scroll',()=>{const i=Math.round(track.scrollLeft/(track.firstElementChild.offsetWidth+12)); dots.forEach((d,j)=>d.classList.toggle('on',j===i));},{passive:true});
+}
+</script>
+</body>
+</html>

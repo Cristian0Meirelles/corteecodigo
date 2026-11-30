@@ -48,8 +48,10 @@
   .hero-grid{display:flex;flex-direction:column}
   .hero-photo{position:relative;height:min(56svh,470px);overflow:hidden}
   .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:42% 60%}
-  .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,26,69,0) 50%,rgba(13,26,69,.8) 85%,#0D1A45 100%)}
-  .hero-photo span{position:absolute;left:14px;top:14px;z-index:1;background:rgba(13,26,69,.85);font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
+  .hero-photo span{z-index:2}
+  .hero-photo::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(13,26,69,0) 50%,rgba(13,26,69,.8) 85%,#0D1A45 100%)}
+  .hero-photo span{position:absolute;right:14px;bottom:14px;z-index:1;background:rgba(13,26,69,.85);font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
+  @media (max-width:759px){.hero-photo span{top:14px;bottom:auto}}
   .hero-copy{position:relative;z-index:1;margin-top:-70px;padding:0 20px 34px}
   .rating{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--navy2);border-radius:999px;padding:6px 14px 6px 10px;font-size:14px;font-weight:500}
   .stars{color:#F5A623;letter-spacing:1px}
@@ -89,6 +91,16 @@
   .tile h3{font-size:24px;font-weight:800}
   .tile p{font-size:15px;opacity:.9;margin-top:4px}
 
+  button.tile{border:0;font:inherit;text-align:left;cursor:pointer;width:100%;transition:transform .2s}
+  button.tile:hover{transform:translateY(-3px)}
+  button.tile:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+  .chip{position:absolute!important;top:14px;left:14px;background:var(--red);color:#fff;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
+  dialog.bam{border:0;padding:0;background:transparent;width:min(560px,92vw);margin:auto}
+  dialog.bam::backdrop{background:rgba(13,26,69,.85);backdrop-filter:blur(4px)}
+  .bam .mh{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#fff;margin-bottom:12px}
+  .bam .mh h3{font-size:22px}
+  .bam .x{width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--navy2);font-size:22px;cursor:pointer;flex:none}
+  .bam .compare{aspect-ratio:4/3;max-width:none;max-height:80vh}
   /* holiday band */
   .holiday{background:var(--navy2);color:#fff;padding:0}
   .holiday-grid{display:grid}
@@ -149,6 +161,7 @@
     .links{display:flex}
     .hero-grid{display:grid;grid-template-columns:1fr 1.1fr;align-items:stretch;min-height:600px}
     .hero-photo{order:2;height:auto}
+    .hero-photo span{bottom:22px;right:22px}
     .hero-photo::after{background:linear-gradient(90deg,#0D1A45 0%,rgba(13,26,69,0) 30%)}
     .hero-copy{margin:0;padding:70px 40px 70px max(20px,calc((100vw - 1140px)/2));align-self:center}
     section{padding:80px 0}
@@ -157,6 +170,7 @@
     .svc .tile:nth-child(1){grid-column:span 4;grid-row:span 2}
     .svc .tile:nth-child(2),.svc .tile:nth-child(3){grid-column:span 2}
     .svc .tile:nth-child(n+4){grid-column:span 2}
+    .svc .tile:nth-child(3){grid-column:span 2}
     .holiday-grid{grid-template-columns:1.2fr 1fr}
     .holiday-copy{padding:70px 50px}
     .rev-track{overflow:visible;margin:0;padding:0}
@@ -182,8 +196,8 @@
   <section class="hero" style="padding:0" aria-labelledby="h1">
     <div class="hero-grid">
       <figure class="hero-photo">
-        <img src="/demo/noble-services/img/lights-sign.jpg" alt="A Central Florida home lit up for the holidays, with the Noble Services yard sign on the lawn" width="875" height="656" fetchpriority="high">
-        <span>A real Noble Services job</span>
+        <img src="/demo/noble-services/img/lights-sign.jpg" alt="A Central Florida home lit up for the holidays, with the Noble Services yard sign on the lawn" width="1000" height="749" fetchpriority="high">
+        <span>Real Noble job · Central Florida</span>
       </figure>
       <div class="hero-copy">
         <span class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 on Google · 92 reviews</span>
@@ -223,14 +237,14 @@
     <div class="wrap">
       <div class="head">
         <h2 id="svh">What Noble does</h2>
-        <p>Every photo here is a real job from their Instagram.</p>
+        <p>Every photo is a real Noble job. Tap a service to see its before &amp; after.</p>
       </div>
       <div class="svc">
-        <article class="tile" style="background-image:url(/demo/noble-services/img/front-house.jpg)"><h3>Landscaping &amp; curb appeal</h3><p>Shaped shrubs, fresh mulch, clean edges and a front yard that looks cared for.</p></article>
-        <article class="tile" style="background-image:url(/demo/noble-services/img/rock-porch.jpg)"><h3>Rock &amp; gravel beds</h3><p>Low-maintenance beds that hold up to Florida rain.</p></article>
-        <article class="tile" style="background-image:url(/demo/noble-services/img/mulch-white-house.jpg)"><h3>Mulch &amp; bed refresh</h3><p>Black, red or brown mulch, weeds pulled first.</p></article>
+        <button type="button" class="tile" style="background-image:url(/demo/noble-services/img/mulch-before.jpg)" data-b="/demo/noble-services/img/mulch-before.jpg" data-a="/demo/noble-services/img/mulch-after.jpg" data-t="Mulch &amp; curb appeal" data-alt="front beds of a white stucco home"><span class="chip">See before &amp; after</span><h3>Mulch &amp; curb appeal</h3><p>Overgrown shrubs out, fresh black mulch and clean lines in.</p></button>
+        <button type="button" class="tile" style="background-image:url(/demo/noble-services/img/porch-before.jpg)" data-b="/demo/noble-services/img/porch-before.jpg" data-a="/demo/noble-services/img/porch-after.jpg" data-t="Rock &amp; gravel beds" data-alt="front porch bed"><span class="chip">See before &amp; after</span><h3>Rock &amp; gravel beds</h3><p>Low-maintenance beds that hold up to Florida rain.</p></button>
+        <button type="button" class="tile" style="background-image:url(/demo/noble-services/img/yard-before.jpg)" data-b="/demo/noble-services/img/yard-before.jpg" data-a="/demo/noble-services/img/yard-after.jpg" data-t="Backyard makeovers" data-alt="side yard along the fence"><span class="chip">See before &amp; after</span><h3>Backyard makeovers</h3><p>11,000 lb of rock, new beds and a clean path.</p></button>
+        <button type="button" class="tile" style="background-image:url(/demo/noble-services/img/leaves-before.jpg)" data-b="/demo/noble-services/img/leaves-before.jpg" data-a="/demo/noble-services/img/leaves-after.jpg" data-t="Yard cleanups" data-alt="backyard lawn"><span class="chip">See before &amp; after</span><h3>Yard cleanups</h3><p>Leaves, weeds and debris hauled away in one visit.</p></button>
         <article class="tile" style="background-image:url(/demo/noble-services/img/lawn-stripes.jpg);background-position:30% center"><h3>Lawn care</h3><p>Mowing, edging and trimming on a schedule.</p></article>
-        <article class="tile" style="background-image:url(/demo/noble-services/img/front-yard.jpg)"><h3>Yard cleanups</h3><p>Weeds, overgrown vines and debris hauled away.</p></article>
         <article class="tile" style="background-image:url(/demo/noble-services/img/sidewalk-clean.jpg)"><h3>Exterior cleaning</h3><p>Sidewalks, driveways and walls washed clean.</p></article>
       </div>
     </div>
@@ -302,6 +316,15 @@
   </section>
 </main>
 
+<dialog class="bam" id="bam" aria-labelledby="bamT">
+  <div class="mh"><h3 id="bamT">Before &amp; after</h3><button class="x" type="button" id="bamX" aria-label="Close">×</button></div>
+  <div class="compare" id="cmp2">
+    <img class="b" src="" alt="" width="1000" height="749"><img class="after a" src="" alt="" width="1000" height="749">
+    <span class="lbl lb">Before</span><span class="lbl la">After</span><span class="bar" aria-hidden="true"></span>
+    <input type="range" min="0" max="100" value="50" aria-label="Slide to compare before and after"><span class="knob" aria-hidden="true">⇆</span>
+  </div>
+</dialog>
+
 <footer>
   <div class="wrap">
     <b>Noble Services of Central Florida LLC</b><br>
@@ -318,24 +341,28 @@
 
 <script>
 {
-  const cmp=document.getElementById('compare'), r=cmp.querySelector('input');
-  const set=v=>{v=Math.max(0,Math.min(100,v)); r.value=v; cmp.style.setProperty('--x',v+'%');};
-  set(50);
-  let down=false,sx=0,sy=0,lock=null;
-  const at=e=>{const b=cmp.getBoundingClientRect(); return (e.clientX-b.left)/b.width*100;};
-  cmp.addEventListener('pointerdown',e=>{down=true;lock=null;sx=e.clientX;sy=e.clientY; if(e.pointerType==='mouse'){lock='x';set(at(e));}});
-  cmp.addEventListener('pointermove',e=>{ if(!down) return;
-    if(lock===null){const dx=Math.abs(e.clientX-sx),dy=Math.abs(e.clientY-sy); if(dx<6&&dy<6) return; lock=dx>dy?'x':'y'; if(lock==='x') cmp.setPointerCapture(e.pointerId);}
-    if(lock==='x') set(at(e)); });
-  cmp.addEventListener('pointerup',e=>{ if(down&&lock===null) set(at(e)); down=false; });
-  cmp.addEventListener('pointercancel',()=>{down=false;});
-  r.addEventListener('input',()=>set(+r.value));
-  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
-    const io=new IntersectionObserver(en=>{ if(!en[0].isIntersecting) return; io.disconnect(); let t0=null;
-      const step=ts=>{ if(!t0) t0=ts; const k=Math.min(1,(ts-t0)/1600); set(50+Math.sin(k*Math.PI*2)*28*(1-k)); if(k<1) requestAnimationFrame(step); };
-      requestAnimationFrame(step); },{threshold:.6});
-    io.observe(cmp);
-  }
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const wire=cmp=>{ const r=cmp.querySelector('input'); const set=v=>{v=Math.max(0,Math.min(100,v)); r.value=v; cmp.style.setProperty('--x',v+'%');};
+    set(50); let down=false,sx=0,sy=0,lock=null;
+    const at=e=>{const b=cmp.getBoundingClientRect(); return (e.clientX-b.left)/b.width*100;};
+    cmp.addEventListener('pointerdown',e=>{down=true;lock=null;sx=e.clientX;sy=e.clientY; if(e.pointerType==='mouse'){lock='x';set(at(e));}});
+    cmp.addEventListener('pointermove',e=>{ if(!down) return;
+      if(lock===null){const dx=Math.abs(e.clientX-sx),dy=Math.abs(e.clientY-sy); if(dx<6&&dy<6) return; lock=dx>dy?'x':'y'; if(lock==='x') cmp.setPointerCapture(e.pointerId);}
+      if(lock==='x') set(at(e)); });
+    cmp.addEventListener('pointerup',e=>{ if(down&&lock===null) set(at(e)); down=false; });
+    cmp.addEventListener('pointercancel',()=>{down=false;});
+    r.addEventListener('input',()=>set(+r.value));
+    return set; };
+  const wiggle=set=>{ if(reduce) return; let t0=null; const step=ts=>{ if(!t0) t0=ts; const k=Math.min(1,(ts-t0)/1600); set(50+Math.sin(k*Math.PI*2)*28*(1-k)); if(k<1) requestAnimationFrame(step); }; requestAnimationFrame(step); };
+  const c1=document.getElementById('compare'), s1=wire(c1);
+  const io=new IntersectionObserver(en=>{ if(en[0].isIntersecting){ io.disconnect(); wiggle(s1);} },{threshold:.6}); io.observe(c1);
+  const dlg=document.getElementById('bam'), c2=document.getElementById('cmp2'), s2=wire(c2);
+  const ib=c2.querySelector('.b'), ia=c2.querySelector('.a'), tt=document.getElementById('bamT');
+  document.querySelectorAll('button.tile[data-b]').forEach(t=>t.addEventListener('click',()=>{
+    ib.src=t.dataset.b; ia.src=t.dataset.a; ib.alt='Before: '+t.dataset.alt; ia.alt='After: '+t.dataset.alt+', finished by Noble';
+    tt.innerHTML=t.dataset.t; s2(50); dlg.showModal?dlg.showModal():dlg.setAttribute('open',''); wiggle(s2); }));
+  document.getElementById('bamX').addEventListener('click',()=>dlg.close());
+  dlg.addEventListener('click',e=>{ if(e.target===dlg) dlg.close(); });
   const sticky=document.getElementById('sticky');
   new IntersectionObserver(en=>sticky.classList.toggle('show',!en[0].isIntersecting)).observe(document.querySelector('.hero'));
   const track=document.getElementById('revTrack'), dots=[...document.querySelectorAll('#dots i')];

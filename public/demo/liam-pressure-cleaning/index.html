@@ -8,7 +8,7 @@
 <meta name="description" content="Family-owned pressure washing in Orlando, FL since 2016. House exteriors, driveways, roofs and patios. Free estimates and 10% senior discount.">
 <meta property="og:title" content="LIAM Pressure Cleaning · Orlando, FL">
 <meta property="og:description" content="Concept preview by Corte & Código. Family-owned pressure washing since 2016.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E2233'/%3E%3Cpath d='M32 12c8 11 14 19 14 27a14 14 0 0 1-28 0c0-8 6-16 14-27z' fill='%2333B5DB'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -39,7 +39,7 @@
   header{position:sticky;top:0;z-index:20;background:rgba(246,248,249,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(14,34,51,.08)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
   .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Bricolage Grotesque";font-weight:800;font-size:19px}
-  .brand svg{width:30px;height:30px}
+  .brand img{width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px rgba(14,34,51,.1)}
   .brand small{display:block;font-family:"DM Sans";font-weight:500;font-size:11px;color:var(--muted);letter-spacing:.02em;margin-top:-2px}
   .nav-links{display:none;gap:28px;font-weight:500;font-size:15px}
   .nav-links a{text-decoration:none;opacity:.8}
@@ -106,6 +106,16 @@
   .tile.photo{color:#fff;background:#222 center/cover no-repeat}
   .tile.photo::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,34,51,0) 30%,rgba(14,34,51,.88) 100%)}
   .tile.photo>*{position:relative}
+  button.tile{border:0;font:inherit;text-align:left;cursor:pointer;width:100%;transition:transform .2s ease}
+  button.tile:hover{transform:translateY(-3px)}
+  button.tile:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+  .chip{position:absolute!important;top:16px;left:16px;background:var(--sun);color:var(--ink);font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
+  dialog.ba-modal{border:0;padding:0;background:transparent;max-width:min(560px,92vw);width:100%;margin:auto}
+  dialog.ba-modal::backdrop{background:rgba(14,34,51,.82);backdrop-filter:blur(4px)}
+  .ba-modal .compare{max-width:none;max-height:78vh;aspect-ratio:4/5;margin-inline:auto}
+  .ba-modal header.mh{position:static;display:flex;justify-content:space-between;align-items:center;gap:12px;color:#fff;background:none;border:0;backdrop-filter:none;margin-bottom:12px}
+  .ba-modal h3{font-size:24px}
+  .ba-modal .x{width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:22px;cursor:pointer;flex:none}
   .t-house{background:var(--ink);color:#fff}
   .t-drive{background:var(--concrete)}
   .t-roof{background:#E3F4FA}
@@ -173,7 +183,7 @@
     .t-house h3{font-size:34px}
     .t-drive{grid-column:span 2}
     .t-roof{grid-column:span 2}
-    .t-com{grid-column:span 6;min-height:0;grid-row:auto}
+    .t-com{grid-column:span 6;grid-row:auto;min-height:0;height:auto;padding:22px 24px}
     .steps{grid-template-columns:repeat(4,1fr);gap:24px}
     .step{grid-template-columns:1fr;border-top:3px solid var(--ink)}
     .rev-track{overflow:visible;margin:0;padding:0}
@@ -195,7 +205,7 @@
 <header>
   <div class="wrap nav">
     <a class="brand" href="#top" aria-label="LIAM Pressure Cleaning, home">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0E2233"/><path d="M32 12c8 11 14 19 14 27a14 14 0 0 1-28 0c0-8 6-16 14-27z" fill="#33B5DB"/><path d="M26 40a7 7 0 0 0 6 6" stroke="#F6F8F9" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+      <img src="img/logo.png" alt="LIAM Pressure Cleaning logo" width="44" height="44">
       <span>LIAM<small>Pressure Cleaning · Orlando</small></span>
     </a>
     <nav class="nav-links" aria-label="Main">
@@ -248,12 +258,12 @@
         </div>
         <p class="credit">Photos from @liam_pressure_cleaning on Instagram, used only in this preview.</p>
       </div>
-      <div class="compare" id="compare">
+      <div class="compare" id="compare" data-intro>
         <img id="imgB" src="img/patio-before.jpg" alt="Before: patio pavers next to the pool, with weeds and dirt" width="700" height="874">
         <img id="imgA" class="after" src="img/patio-after.jpg" alt="After: patio pavers next to the pool, clean" width="700" height="874">
         <span class="lbl lb">Before</span><span class="lbl la">After</span>
         <span class="bar" aria-hidden="true"></span>
-        <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Slide to compare before and after">
+        <input type="range" min="0" max="100" value="50" aria-label="Slide to compare before and after">
         <span class="knob" aria-hidden="true">⇆</span>
       </div>
     </div>
@@ -263,29 +273,34 @@
     <div class="wrap">
       <div class="sec-head">
         <h2 id="sv">What Rudy cleans</h2>
-        <p>Florida heat, rain and humidity leave mildew, algae and dirt on every surface. These are the jobs his customers book most. All photos are his own work.</p>
+        <p>Florida heat, rain and humidity leave mildew, algae and dirt on every surface. These are the jobs his customers book most. Tap any of them to see a real before and after.</p>
       </div>
       <div class="bento">
-        <article class="tile photo t-house" style="background-image:url(img/roof.jpg)">
+        <button type="button" class="tile photo t-house" style="background-image:url(img/roof.jpg)" data-b="img/roof.jpg" data-a="img/roof-after.jpg" data-t="Roofs &amp; house washing" data-alt="tile roof">
+          <span class="chip">See before &amp; after</span>
           <h3>Roofs &amp; house washing</h3>
           <p>Black streaks on tile roofs, mildew on walls, porch ceilings and windows.</p>
-        </article>
-        <article class="tile photo t-drive" style="background-image:url(img/driveway.jpg)">
+        </button>
+        <button type="button" class="tile photo t-drive" style="background-image:url(img/driveway.jpg)" data-b="img/driveway.jpg" data-a="img/driveway-after.jpg" data-t="Driveways &amp; sidewalks" data-alt="stamped concrete driveway">
+          <span class="chip">See before &amp; after</span>
           <h3>Driveways &amp; sidewalks</h3>
           <p>Dark stains and green edges on concrete.</p>
-        </article>
-        <article class="tile photo t-roof" style="background-image:url(img/patio-after.jpg)">
+        </button>
+        <button type="button" class="tile photo t-roof" style="background-image:url(img/patio-before.jpg)" data-b="img/patio-before.jpg" data-a="img/patio-after.jpg" data-t="Patios &amp; pavers" data-alt="paver patio by the pool">
+          <span class="chip">See before &amp; after</span>
           <h3>Patios &amp; pavers</h3>
           <p>Weeds out of the joints and color back in the stone.</p>
-        </article>
-        <article class="tile photo t-pool" style="background-image:url(img/pool-deck.jpg)">
+        </button>
+        <button type="button" class="tile photo t-pool" style="background-image:url(img/pool-deck.jpg)" data-b="img/pool-deck.jpg" data-a="img/pool-deck-after.jpg" data-t="Pool decks" data-alt="concrete pool deck">
+          <span class="chip">See before &amp; after</span>
           <h3>Pool decks</h3>
           <p>Algae and dark patches around the pool.</p>
-        </article>
-        <article class="tile photo t-walk" style="background-image:url(img/walkway.jpg)">
+        </button>
+        <button type="button" class="tile photo t-walk" style="background-image:url(img/walkway.jpg)" data-b="img/walkway.jpg" data-a="img/walkway-after.jpg" data-t="Walkways &amp; gutters" data-alt="front sidewalk">
+          <span class="chip">See before &amp; after</span>
           <h3>Walkways &amp; gutters</h3>
           <p>Front walks, gutters and the spots you dread climbing up to.</p>
-        </article>
+        </button>
         <article class="tile t-com">
           <h3>Commercial properties</h3>
           <p>Storefronts, sidewalks and building exteriors for businesses in Central Florida.</p>
@@ -369,6 +384,18 @@
   </section>
 </main>
 
+<dialog class="ba-modal" id="baModal" aria-labelledby="mTitle">
+  <header class="mh"><h3 id="mTitle">Before &amp; after</h3><button class="x" type="button" id="mClose" aria-label="Close">×</button></header>
+  <div class="compare" id="mCompare">
+    <img class="mB" src="" alt="" width="700" height="874">
+    <img class="after mA" src="" alt="" width="700" height="874">
+    <span class="lbl lb">Before</span><span class="lbl la">After</span>
+    <span class="bar" aria-hidden="true"></span>
+    <input type="range" min="0" max="100" value="50" aria-label="Slide to compare before and after">
+    <span class="knob" aria-hidden="true">⇆</span>
+  </div>
+</dialog>
+
 <footer>
   <div class="wrap">
     <strong>LIAM Pressure Cleaning LLC</strong><br>
@@ -385,20 +412,13 @@
 
 <script>
 {
-  const cmp=document.getElementById('compare'), rng=document.getElementById('baRange');
-  const setX=v=>cmp.style.setProperty('--x',v+'%');
-  rng.addEventListener('input',()=>setX(rng.value));
-  setX(50);
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // intro: handle glides once so people see it moves
-  if(!reduce){
-    const io=new IntersectionObserver(en=>{ if(!en[0].isIntersecting) return; io.disconnect();
-      let t0=null; const step=ts=>{ if(!t0) t0=ts; const k=Math.min(1,(ts-t0)/1600);
-        const v=50+Math.sin(k*Math.PI*2)*28*(1-k); rng.value=v; setX(v); if(k<1) requestAnimationFrame(step); };
-      requestAnimationFrame(step); },{threshold:.6});
-    io.observe(cmp);
-  }
-  // tabs
+  const wire=cmp=>{ const r=cmp.querySelector('input'); const set=v=>cmp.style.setProperty('--x',v+'%'); r.addEventListener('input',()=>set(r.value)); set(r.value); return {r,set}; };
+  const wiggle=(c)=>{ if(reduce) return; let t0=null; const step=ts=>{ if(!t0) t0=ts; const k=Math.min(1,(ts-t0)/1600); const v=50+Math.sin(k*Math.PI*2)*28*(1-k); c.r.value=v; c.set(v); if(k<1) requestAnimationFrame(step); }; requestAnimationFrame(step); };
+
+  // results section
+  const cmp=document.getElementById('compare'); const C=wire(cmp);
+  const io=new IntersectionObserver(en=>{ if(en[0].isIntersecting){ io.disconnect(); wiggle(C); } },{threshold:.6}); io.observe(cmp);
   const tabs=[...document.querySelectorAll('.tabs button')], pill=document.getElementById('pill');
   const imgB=document.getElementById('imgB'), imgA=document.getElementById('imgA');
   const place=b=>{ pill.style.width=b.offsetWidth+'px'; pill.style.transform=`translateX(${b.offsetLeft-4}px)`; };
@@ -406,11 +426,22 @@
     tabs.forEach(x=>x.setAttribute('aria-selected',x===b)); place(b);
     imgB.src=b.dataset.b; imgA.src=b.dataset.a;
     imgB.alt='Before: '+b.dataset.alt+', dirty'; imgA.alt='After: '+b.dataset.alt+', clean';
-    rng.value=50; setX(50);
+    C.r.value=50; C.set(50);
   }));
   const ready=()=>place(tabs.find(x=>x.getAttribute('aria-selected')==='true'));
-  document.fonts ? document.fonts.ready.then(ready) : ready();
-  addEventListener('resize',ready);
+  (document.fonts?document.fonts.ready:Promise.resolve()).then(ready); addEventListener('resize',ready);
+
+  // service tiles open a before/after dialog
+  const dlg=document.getElementById('baModal'), mc=document.getElementById('mCompare'), M=wire(mc);
+  const mB=mc.querySelector('.mB'), mA=mc.querySelector('.mA'), mT=document.getElementById('mTitle');
+  document.querySelectorAll('button.tile[data-b]').forEach(t=>t.addEventListener('click',()=>{
+    mB.src=t.dataset.b; mA.src=t.dataset.a; mB.alt='Before: '+t.dataset.alt; mA.alt='After: '+t.dataset.alt+', cleaned by Rudy';
+    mT.innerHTML=t.dataset.t; M.r.value=50; M.set(50);
+    if(dlg.showModal){ dlg.showModal(); } else { dlg.setAttribute('open',''); }
+    wiggle(M);
+  }));
+  document.getElementById('mClose').addEventListener('click',()=>dlg.close());
+  dlg.addEventListener('click',e=>{ if(e.target===dlg) dlg.close(); });
 
   // sticky call bar
   const sticky=document.getElementById('sticky');

@@ -107,7 +107,12 @@
   .holiday-img{min-height:300px;background:url(/demo/noble-services/img/lights-palms.jpg) center 40%/cover}
   .holiday-copy{padding:40px 20px}
   .holiday-copy h2{font-size:clamp(30px,8vw,46px);font-weight:900}
-  .holiday-copy p{color:#d6ddf0;margin:12px 0 22px}
+  .holiday-copy p{color:#d6ddf0;margin:12px 0 16px}
+  .season{display:inline-block;background:var(--red);color:#fff;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;margin-bottom:14px}
+  .lights-list{list-style:none;display:grid;gap:8px;margin:0 0 22px;font-weight:500}
+  .lights-list li::before{content:"✦ ";color:#ffd25a}
+  .xmas{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;background:var(--red);color:#fff;text-align:center;font-size:14.5px;font-weight:700;padding:10px 16px;text-decoration:none;min-height:44px}
+  .xmas u{text-underline-offset:3px}
 
   /* reviews */
   .reviews{background:#fff}
@@ -184,10 +189,12 @@
 <body>
 <div class="proto">Concept preview by Corte &amp; Código. <b>Not the official website</b> of Noble Services of Central Florida.</div>
 
+<a class="xmas" href="#lights">🎄 Christmas is around the corner! <u>Get a Christmas light quote</u></a>
+
 <header>
   <div class="wrap nav">
     <a class="brand" href="#top"><img src="/demo/noble-services/img/logo.png" alt="Noble Services logo" width="42" height="42"><span><b>NOBLE SERVICES</b><small>of Central Florida</small></span></a>
-    <nav class="links" aria-label="Main"><a href="#work">Our work</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+    <nav class="links" aria-label="Main"><a href="#work">Our work</a><a href="#services">Services</a><a href="#lights">Christmas lights</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
     <a class="btn btn-red btn-sm" href="tel:+14077657503">Call</a>
   </div>
 </header>
@@ -207,7 +214,7 @@
           <a class="btn btn-red" href="tel:+14077657503">Call for a free quote</a>
           <a class="btn btn-line" href="sms:+14077657503">Text Elijah</a>
         </div>
-        <div class="perks"><span>Free quotes</span><span>Homes &amp; businesses</span><span>Fair prices</span></div>
+        <div class="perks"><span>Free quotes</span><span>Homes &amp; businesses</span><span>Christmas lights</span></div>
       </div>
     </div>
   </section>
@@ -250,13 +257,23 @@
     </div>
   </section>
 
-  <section class="holiday" aria-labelledby="hh">
+  <section class="holiday" id="lights" aria-labelledby="hh">
     <div class="holiday-grid">
       <div class="holiday-img" role="img" aria-label="Palm trees wrapped in red and white lights in front of a Florida home"></div>
       <div class="holiday-copy">
-        <h2 id="hh">Christmas lights, up and taken down for you.</h2>
-        <p>Palm trees, rooflines and oaks wrapped by the Noble crew. Booking now for this season.</p>
-        <a class="btn btn-red" href="sms:+14077657503">Text to book lights</a>
+        <span class="season">Booking now for this Christmas</span>
+        <h2 id="hh">Christmas is around the corner.</h2>
+        <p>Let the Noble crew light up your home. Palm trunks wrapped from the ground up, trees, porches and entryways, all installed for you so you don't touch a ladder.</p>
+        <ul class="lights-list">
+          <li>Palm tree &amp; tree wraps</li>
+          <li>Porches, steps &amp; entryways</li>
+          <li>Homes, HOAs &amp; businesses</li>
+          <li>Free quote by text or DM</li>
+        </ul>
+        <div class="ctas">
+          <a class="btn btn-red" href="sms:+14077657503?&body=Hi%20Elijah!%20I%27d%20like%20a%20Christmas%20light%20quote.">Text for a lights quote</a>
+          <a class="btn btn-line" style="color:#fff;border-color:rgba(255,255,255,.5)" href="https://ig.me/m/nobleservicesofcentralflorida" target="_blank" rel="noopener">Message on Instagram</a>
+        </div>
       </div>
     </div>
   </section>
